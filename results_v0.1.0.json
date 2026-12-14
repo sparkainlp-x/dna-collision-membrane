@@ -1,0 +1,170 @@
+{
+ "claims": {
+  "C1": true,
+  "C10": true,
+  "C11": true,
+  "C12": false,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "C5": true,
+  "C6": true,
+  "C7": true,
+  "C8": true,
+  "C9": true
+ },
+ "e1": {
+  "auc": 0.7728,
+  "auc_shuffled": 0.4571,
+  "fid": 0.8919,
+  "flip_rate_nonweak": 0.0994,
+  "flip_rate_weak": 0.4031,
+  "spearman_weak_fid": -0.5281,
+  "via_rate": 0.4263,
+  "weak_mean": 1.37
+ },
+ "e2": {
+  "codepin_fid": 0.8293,
+  "codepin_flipback_nonweak": 0.3001,
+  "codepin_flipback_weak": 0.0735,
+  "dissenter_fid_own": 0.0831,
+  "majority_fid": 0.9658,
+  "majority_flipback_nonweak": 0.9022,
+  "majority_flipback_weak": 0.3302,
+  "majority_via": 0.9506,
+  "partner_fid": 0.9949,
+  "wounded_fid": 0.7623
+ },
+ "e3": {
+  "0.0": {
+   "jaccard": 0.0169,
+   "partner_fid": 0.8456,
+   "repair_fid": 0.9605,
+   "repair_via": 0.96,
+   "weak_part": 3.855,
+   "weak_spec": 3.945
+  },
+  "0.5": {
+   "jaccard": 0.1931,
+   "partner_fid": 0.8391,
+   "repair_fid": 0.8638,
+   "repair_via": 0.0,
+   "weak_part": 3.8675,
+   "weak_spec": 3.82
+  },
+  "1.0": {
+   "jaccard": 0.995,
+   "partner_fid": 0.8333,
+   "repair_fid": 0.8333,
+   "repair_via": 0.0,
+   "weak_part": 3.795,
+   "weak_spec": 3.795
+  },
+  "spearman_jaccard_fid": -0.7591
+ },
+ "e4": {
+  "high": {
+   "single_fid": [
+    0.851,
+    0.7677,
+    0.7135,
+    0.6706,
+    0.655,
+    0.6375
+   ],
+   "trio_fid": [
+    0.9094,
+    0.8474,
+    0.799,
+    0.7619,
+    0.7379,
+    0.7223
+   ],
+   "trio_via": [
+    0.5433,
+    0.0833,
+    0.02,
+    0.02,
+    0.01,
+    0.0
+   ]
+  },
+  "low": {
+   "single_fid": [
+    0.8898,
+    0.8127,
+    0.7556,
+    0.7175,
+    0.6819,
+    0.6548
+   ],
+   "trio_fid": [
+    0.9311,
+    0.8792,
+    0.8365,
+    0.8035,
+    0.7742,
+    0.7535
+   ],
+   "trio_via": [
+    0.74,
+    0.29,
+    0.1,
+    0.01,
+    0.01,
+    0.02
+   ]
+  },
+  "n_high": 100,
+  "n_low": 100,
+  "weak_high": 3.73,
+  "weak_low": 0.66
+ },
+ "e5": {
+  "n": 120,
+  "none": {
+   "group_fid": [
+    0.9157,
+    0.8443,
+    0.7981,
+    0.7632,
+    0.7299,
+    0.7132
+   ],
+   "high_member_fid_h6": 0.7132,
+   "member0_fid_h6": 0.7132
+  },
+  "walledit": {
+   "group_fid": [
+    0.9089,
+    0.8423,
+    0.8011,
+    0.7685,
+    0.7466,
+    0.7282
+   ],
+   "high_member_fid_h6": 0.7189,
+   "member0_fid_h6": 0.7469
+  },
+  "walls_edited": 53.3,
+  "walls_orig": 60.4333,
+  "walls_walled": 53.8667,
+  "weak_edited": 1.7,
+  "weak_orig": 3.75,
+  "weak_walled": 3.7917,
+  "weakflip": {
+   "group_fid": [
+    0.9137,
+    0.8488,
+    0.7968,
+    0.766,
+    0.7413,
+    0.7183
+   ],
+   "high_member_fid_h6": 0.7108,
+   "member0_fid_h6": 0.7335
+  }
+ },
+ "score": "11/12",
+ "seed": 111
+}
